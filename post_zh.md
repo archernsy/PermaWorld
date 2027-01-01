@@ -1135,7 +1135,7 @@ change_s=5.25s / -22.15°/s · 拒绝全局拟合，接受连续转向。
 ```bibtex
 @misc{xiao2026permaworld,
   author       = {Xiao, Junyuan},
-  title        = {Do Interactive World Models Access a World, or Improvise One?},
+  title        = {{PermaWorld}: Do Interactive World Models Access a World, or Improvise One?},
   year         = {2026},
   month        = dec,
   howpublished = {Technical blog post, Tsinghua University},
