@@ -1,0 +1,11 @@
+id,scene,recording,model,branch,seed,R1_mean_step,R2_mean_step,frames,prefill
+p4_001_H_lingbot_kvfork_42,p4_001,B204,lingbot_kvfork,H,42,3.27479062654,2.06589699502,121,37
+p4_002_H_lingbot_kvfork_42,p4_002,B218,lingbot_kvfork,H,42,4.06561930713,6.16303786914,121,37
+p4_003_H_lingbot_kvfork_42,p4_003,B310,lingbot_kvfork,H,42,1.59006855413,2.60142891019,121,37
+p4_004_H_lingbot_kvfork_42,p4_004,B204,lingbot_kvfork,H,42,4.49380836261,4.90745232971,121,37
+p4_005_H_lingbot_kvfork_42,p4_005,B361,lingbot_kvfork,H,42,1.36086173775,2.31465006403,121,37
+p4_006_H_lingbot_kvfork_42,p4_006,B377,lingbot_kvfork,H,42,14.9541009204,30.0475142493,121,37
+p4_007_H_lingbot_kvfork_42,p4_007,B345,lingbot_kvfork,H,42,1.6746445595,3.18511184134,121,37
+p4_008_H_lingbot_kvfork_42,p4_008,B377,lingbot_kvfork,H,42,3.33902416944,5.52114751123,121,37
+p4_009_H_lingbot_kvfork_42,p4_009,B379,lingbot_kvfork,H,42,4.97614677073,4.86626788759,121,37
+p4_010_H_lingbot_kvfork_42,p4_010,B310,lingbot_kvfork,H,42,3.5587974948,1.56881741556,121,37
