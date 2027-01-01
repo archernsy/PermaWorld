@@ -1,7 +1,7 @@
 ---
 title: "交互世界模型在访问一个世界，还是在临时编造？"
 description: "用真实 360° 录像和 554 段生成视频，测交互世界模型的持久状态与在线纠错。"
-date: 2026-12-31T00:00:00+08:00
+date: 2027-01-01T00:00:00+08:00
 author: "Junyuan Xiao"
 lang: zh
 translationKey: permaworld
@@ -1133,11 +1133,11 @@ change_s=5.25s / -22.15°/s · 拒绝全局拟合，接受连续转向。
 [下载 .bib](permaworld.bib)
 
 ```bibtex
-@misc{xiao2026permaworld,
+@misc{xiao2027permaworld,
   author       = {Xiao, Junyuan},
   title        = {{PermaWorld}: Do Interactive World Models Access a World, or Improvise One?},
-  year         = {2026},
-  month        = dec,
+  year         = {2027},
+  month        = jan,
   howpublished = {Technical blog post, Tsinghua University},
   url          = {https://archernsy.github.io/PermaWorld/}
 }

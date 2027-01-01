@@ -1,7 +1,7 @@
 ---
 title: "Do Interactive World Models Access a World, or Improvise One?"
 description: "Probing persistent world state and online belief revision across 554 rollouts from real 360° video."
-date: 2026-12-31T00:00:00+08:00
+date: 2027-01-01T00:00:00+08:00
 author: "Junyuan Xiao"
 lang: en
 translationKey: permaworld
@@ -1133,11 +1133,11 @@ change_s=5.25s / -22.15°/s · Global fit rejected. Continuous turn accepted.
 [Download .bib](permaworld.bib)
 
 ```bibtex
-@misc{xiao2026permaworld,
+@misc{xiao2027permaworld,
   author       = {Xiao, Junyuan},
   title        = {{PermaWorld}: Do Interactive World Models Access a World, or Improvise One?},
-  year         = {2026},
-  month        = dec,
+  year         = {2027},
+  month        = jan,
   howpublished = {Technical blog post, Tsinghua University},
   url          = {https://archernsy.github.io/PermaWorld/}
 }
