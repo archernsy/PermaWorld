@@ -251,6 +251,33 @@ html[lang="zh-CN"] .post-title {
 
 .hero-meta dd a:hover { color: var(--accent); text-decoration-color: var(--accent); }
 
+.hero-meta dd.author-dd {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.hero-meta dd .author-mail {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--band-ink-2);
+  text-decoration: none;
+  padding: 2px;
+  border-radius: 4px;
+  transition: color 0.14s ease, background-color 0.14s ease;
+}
+
+.hero-meta dd .author-mail:hover {
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.hero-meta dd .meta-sep {
+  color: var(--band-ink-2);
+}
+
 /* Dark Media Stage in Hero */
 .hero-stage {
   background: var(--stage);
