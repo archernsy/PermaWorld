@@ -4,8 +4,8 @@ description: "用真实 360° 录像和 554 段生成视频，测交互世界模
 date: 2026-12-31T00:00:00+08:00
 author: "Junyuan Xiao"
 lang: zh
-translationKey: same-world-360
-tags: ["World Models", "Video Generation", "SW360-Probe"]
+translationKey: permaworld
+tags: ["World Models", "Video Generation", "PermaWorld"]
 ShowToc: true
 TocOpen: false
 ShowReadingTime: true
@@ -23,11 +23,11 @@ draft: false
 
 现在做一个简单的小实验：倒回完全相同的开头，换一条路线转开镜头，再在同一时刻回到完全相同的视角。如果模型背后真的有一个持续运转的世界，两段画面里她应该站在同一个位置；如果模型每次转头只是临时往下编，两路画面就会彼此打架。
 
-为了用真实录像直接验证这件事，我用 12 段 360° 实拍视频搭建了 SW360-Probe（36 个场景、554 段生成视频），评测五组交互视频模型配置（`HY-WorldPlay`、`HY-WorldPlay-RL`、`GEN3C`，以及同一权重下两种起步模式的 `LingBot-World v2`：仅给第 0 帧的**单帧原生**模式，和把前 25 帧实拍编码进隔离 KV 缓存的**25 帧 KV 续写**模式）和一个极简显式状态程序（`WorldProgram`）。因为 360° 录像完整记录了镜头背后真实发生的一切，我们可以直接回答两个核心问题：只换转头路线，世界会不会分裂成两个版本？新实拍推翻旧预测时，模型能不能只修正未来、不篡改已经发生过的历史？另外两项小测试分别检查画外时间是否还在走，以及间接线索能否推出画外的人。
+为了用真实录像直接验证这件事，我用 12 段 360° 实拍视频搭建了 PermaWorld（36 个场景、554 段生成视频），评测五组交互视频模型配置（`HY-WorldPlay`、`HY-WorldPlay-RL`、`GEN3C`，以及同一权重下两种起步模式的 `LingBot-World v2`：仅给第 0 帧的**单帧原生**模式，和把前 25 帧实拍编码进隔离 KV 缓存的**25 帧 KV 续写**模式）和一个极简显式状态程序（`WorldProgram`）。因为 360° 录像完整记录了镜头背后真实发生的一切，我们可以直接回答两个核心问题：只换转头路线，世界会不会分裂成两个版本？新实拍推翻旧预测时，模型能不能只修正未来、不篡改已经发生过的历史？另外两项小测试分别检查画外时间是否还在走，以及间接线索能否推出画外的人。
 
-![图 1. SW360-Probe 测试总览。上方：从完全相同的开头分出两条隔离相机路线，看 4.5 秒会合时两边是否一致；左下：人物意外折返后输入新实拍，检查修正未来预测时会不会改坏历史重放；右下：画外时钟与间接线索两项辅助测试。](assets/figures/fig1_overview_paradigm.svg)
+![图 1. PermaWorld 测试总览。上方：从完全相同的开头分出两条隔离相机路线，看 4.5 秒会合时两边是否一致；左下：人物意外折返后输入新实拍，检查修正未来预测时会不会改坏历史重放；右下：画外时钟与间接线索两项辅助测试。](assets/figures/fig1_overview_paradigm.svg)
 
-*图 1. SW360-Probe 测试总览。上方：从完全相同的开头分出两条隔离相机路线，看 4.5 秒会合时两边是否一致；左下：人物意外折返后输入新实拍，检查修正未来预测时会不会改坏历史重放；右下：画外时钟与间接线索两项辅助测试。*
+*图 1. PermaWorld 测试总览。上方：从完全相同的开头分出两条隔离相机路线，看 4.5 秒会合时两边是否一致；左下：人物意外折返后输入新实拍，检查修正未来预测时会不会改坏历史重放；右下：画外时钟与间接线索两项辅助测试。*
 
 > **四个核心结论**
 >
@@ -1051,7 +1051,7 @@ change_s=5.25s / -22.15°/s · 拒绝全局拟合，接受连续转向。
 | HY-WorldPlay ar_rl_model · SHA-256 | 3c2af6d59b464dd39408ae47e5038635b830891fde9682aad7e0d89f619e146c |
 | 64 × NVIDIA L20Y | [gpu_checks.json](assets/data/gpu_checks.json) |
 | 汇总结果 | [eval_summary.json](assets/data/eval_summary.json) · [p4_revision_traces.json](assets/data/p4_revision_traces.json) |
-| 技术报告 PDF | [SW360-Probe 同步技术报告（PDF）](assets/sw360_probe_tech_report.pdf) |
+| 技术报告 PDF | [PermaWorld 同步技术报告（PDF）](assets/permaworld_tech_report.pdf) |
 | 全量索引 | [asset_sha256.json](assets/data/asset_sha256.json) · [video_index.csv](assets/data/video_index.csv) · [prediction_index.csv](assets/data/prediction_index.csv) |
 | 画外时钟 | [p1_metrics.csv](assets/data/p1_metrics.csv) · [p1_scene_fits.csv](assets/data/p1_scene_fits.csv) · [p1_clock_receipts.json](assets/data/p1_clock_receipts.json) |
 | 分叉镜头 | [p2_metrics.csv](assets/data/p2_metrics.csv) · [p2_pairs.csv](assets/data/p2_pairs.csv) · [p2_videos.csv](assets/data/p2_videos.csv) · [p2_gt_calibration.csv](assets/data/p2_gt_calibration.csv) |
@@ -1130,15 +1130,15 @@ change_s=5.25s / -22.15°/s · 拒绝全局拟合，接受连续转向。
 
 ### 引用本文
 
-[下载 .bib](same-world-360.bib)
+[下载 .bib](permaworld.bib)
 
 ```bibtex
-@misc{xiao2026sameworld,
+@misc{xiao2026permaworld,
   author       = {Xiao, Junyuan},
   title        = {Do Interactive World Models Access a World, or Improvise One?},
   year         = {2026},
   month        = dec,
   howpublished = {Technical blog post, Tsinghua University},
-  url          = {https://archernsy.github.io/SameWorld360/}
+  url          = {https://archernsy.github.io/PermaWorld/}
 }
 ```

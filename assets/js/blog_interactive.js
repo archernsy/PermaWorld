@@ -1,4 +1,4 @@
-/* Same-World Log interactive helpers:
+/* PermaWorld interactive helpers:
    theme toggle, Contents rail/popover toggle, hero dark-stage showcase,
    synchronized 5-model P2 lab, P4 revision tabs, scroll-spy chapters, BibTeX copy. */
 

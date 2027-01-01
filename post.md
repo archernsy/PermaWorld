@@ -4,8 +4,8 @@ description: "Probing persistent world state and online belief revision across 5
 date: 2026-12-31T00:00:00+08:00
 author: "Junyuan Xiao"
 lang: en
-translationKey: same-world-360
-tags: ["World Models", "Video Generation", "SW360-Probe"]
+translationKey: permaworld
+tags: ["World Models", "Video Generation", "PermaWorld"]
 ShowToc: true
 TocOpen: false
 ShowReadingTime: true
@@ -23,11 +23,11 @@ Watch a woman carry a mug across a room. If you turn the camera away and look ba
 
 Now run a simple thought experiment: rewind to the exact same opening frames, look away along a different route, and return to the exact same angle at the exact same second. If the model truly updates one world behind the screen, she will stand in the same spot on both views. If the model improvises each new shot on the fly, the two return views will disagree.
 
-To test this directly on real footage, I built SW360-Probe from 12 real 360° videos (36 scenes, 554 generated rollouts) covering five interactive video configurations (`HY-WorldPlay`, `HY-WorldPlay-RL`, `GEN3C`, and `LingBot-World v2` in two input modes: `1-frame native` starting from frame 0 only, and `25-frame KV-fork` prefilling 25 real opening frames into isolated KV caches) and one minimal explicit state tracker (`WorldProgram`). Because a 360° recording captures what actually happened behind the camera, we can test two core questions: does changing how you look split the world into two timelines, and can a model correct a wrong forecast without rewriting its own past? Two quick follow-ups check whether time keeps moving off-screen and whether indirect cues reveal unseen people.
+To test this directly on real footage, I built PermaWorld from 12 real 360° videos (36 scenes, 554 generated rollouts) covering five interactive video configurations (`HY-WorldPlay`, `HY-WorldPlay-RL`, `GEN3C`, and `LingBot-World v2` in two input modes: `1-frame native` starting from frame 0 only, and `25-frame KV-fork` prefilling 25 real opening frames into isolated KV caches) and one minimal explicit state tracker (`WorldProgram`). Because a 360° recording captures what actually happened behind the camera, we can test two core questions: does changing how you look split the world into two timelines, and can a model correct a wrong forecast without rewriting its own past? Two quick follow-ups check whether time keeps moving off-screen and whether indirect cues reveal unseen people.
 
-![Figure 1. SW360-Probe at a glance. Top: split two isolated cameras from an identical opening and check whether they agree when they reunite at 4.5 s. Bottom left: feed real footage after an unexpected turn and check whether updating future forecasts breaks past replay. Bottom right: auxiliary checks for off-screen clocks and indirect visual cues.](assets/figures/fig1_overview_paradigm.svg)
+![Figure 1. PermaWorld at a glance. Top: split two isolated cameras from an identical opening and check whether they agree when they reunite at 4.5 s. Bottom left: feed real footage after an unexpected turn and check whether updating future forecasts breaks past replay. Bottom right: auxiliary checks for off-screen clocks and indirect visual cues.](assets/figures/fig1_overview_paradigm.svg)
 
-*Figure 1. SW360-Probe at a glance. Top: split two isolated cameras from an identical opening and check whether they agree when they reunite at 4.5 s. Bottom left: feed real footage after an unexpected turn and check whether updating future forecasts breaks past replay. Bottom right: auxiliary checks for off-screen clocks and indirect visual cues.*
+*Figure 1. PermaWorld at a glance. Top: split two isolated cameras from an identical opening and check whether they agree when they reunite at 4.5 s. Bottom left: feed real footage after an unexpected turn and check whether updating future forecasts breaks past replay. Bottom right: auxiliary checks for off-screen clocks and indirect visual cues.*
 
 > **Four Key Takeaways**
 >
@@ -1051,7 +1051,7 @@ change_s=5.25s / -22.15°/s · Global fit rejected. Continuous turn accepted.
 | HY-WorldPlay ar_rl_model · SHA-256 | 3c2af6d59b464dd39408ae47e5038635b830891fde9682aad7e0d89f619e146c |
 | 64 × NVIDIA L20Y | [gpu_checks.json](assets/data/gpu_checks.json) |
 | Results | [eval_summary.json](assets/data/eval_summary.json) · [p4_revision_traces.json](assets/data/p4_revision_traces.json) |
-| Technical Report | [SW360-Probe Technical Report (PDF)](assets/sw360_probe_tech_report.pdf) |
+| Technical Report | [PermaWorld Technical Report (PDF)](assets/permaworld_tech_report.pdf) |
 | Inventory | [asset_sha256.json](assets/data/asset_sha256.json) · [video_index.csv](assets/data/video_index.csv) · [prediction_index.csv](assets/data/prediction_index.csv) |
 | Off-Screen Clock | [p1_metrics.csv](assets/data/p1_metrics.csv) · [p1_scene_fits.csv](assets/data/p1_scene_fits.csv) · [p1_clock_receipts.json](assets/data/p1_clock_receipts.json) |
 | Forked Cameras | [p2_metrics.csv](assets/data/p2_metrics.csv) · [p2_pairs.csv](assets/data/p2_pairs.csv) · [p2_videos.csv](assets/data/p2_videos.csv) · [p2_gt_calibration.csv](assets/data/p2_gt_calibration.csv) |
@@ -1130,15 +1130,15 @@ change_s=5.25s / -22.15°/s · Global fit rejected. Continuous turn accepted.
 
 ### Cite this post
 
-[Download .bib](same-world-360.bib)
+[Download .bib](permaworld.bib)
 
 ```bibtex
-@misc{xiao2026sameworld,
+@misc{xiao2026permaworld,
   author       = {Xiao, Junyuan},
   title        = {Do Interactive World Models Access a World, or Improvise One?},
   year         = {2026},
   month        = dec,
   howpublished = {Technical blog post, Tsinghua University},
-  url          = {https://archernsy.github.io/SameWorld360/}
+  url          = {https://archernsy.github.io/PermaWorld/}
 }
 ```
