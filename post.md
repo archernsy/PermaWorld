@@ -1134,11 +1134,10 @@ change_s=5.25s / -22.15°/s · Global fit rejected. Continuous turn accepted.
 
 ```bibtex
 @misc{xiao2027permaworld,
-  author       = {Xiao, Junyuan},
-  title        = {{PermaWorld}: Do Interactive World Models Access a World, or Improvise One?},
-  year         = {2027},
-  month        = jan,
-  howpublished = {Technical blog post, Tsinghua University},
-  url          = {https://archernsy.github.io/PermaWorld/}
+  author = {Xiao, Junyuan},
+  title  = {{PermaWorld}: Do Interactive World Models Access a World, or Improvise One?},
+  year   = {2027},
+  month  = jan,
+  url    = {https://archernsy.github.io/PermaWorld/}
 }
 ```
