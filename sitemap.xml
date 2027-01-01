@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://archernsy.github.io/PermaWorld/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archernsy.github.io/PermaWorld/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://archernsy.github.io/PermaWorld/index_zh.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archernsy.github.io/PermaWorld/"/>
+  </url>
+  <url>
+    <loc>https://archernsy.github.io/PermaWorld/index_zh.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://archernsy.github.io/PermaWorld/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://archernsy.github.io/PermaWorld/index_zh.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://archernsy.github.io/PermaWorld/"/>
+  </url>
+  <url>
+    <loc>https://archernsy.github.io/PermaWorld/assets/permaworld_tech_report.pdf</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+</urlset>
